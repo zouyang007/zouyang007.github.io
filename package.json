@@ -15,16 +15,16 @@
 	},
   "dependencies": {
     "@astrojs/rss": "^4.0.19",
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.3.2",
-    "sharp": "^0.35.0"
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
+    "sharp": "^0.35.5"
   },
   "allowScripts": {
     "esbuild": true
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "pagefind": "^1.5.2",
+    "@astrojs/check": "^0.9.12",
+    "pagefind": "^1.6.0",
     "typescript": "^6.0.3"
   }
 }
